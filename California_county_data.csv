@@ -1,0 +1,57 @@
+FIPS,county,rucc,prevalence,COUNTIES GROUPED,COMMENT_x,95% CONFIDENCE INTERVAL,metro,children_poverty_universe,children_below_poverty,child_poverty_pct,child_poverty_moe_90pct,children_under19_insurance_universe,children_under19_uninsured_n,children_under19_uninsured_pct,children_under19_uninsured_moe_90pct,COUNTY,rate,COMMENT_y,nonmetro
+6001,Alameda,1,3.8,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.1-6.4),Metro,321700,28457,8.8,0.6,347088,8129,2.3,0.3,Alameda,61.9,,0
+6003,Alpine,8,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,321,45,14.0,8.7,362,11,3.0,4.5,Alpine,0.0,,1
+6005,Amador,6,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,6271,337,5.4,2.5,6569,345,5.3,4.1,Amador,104.0,,1
+6007,Butte,3,7.6,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1-14.1),Metro,41917,8857,21.1,2.6,46086,1694,3.7,1.2,Butte,30.0,,0
+6009,Calaveras,6,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,7633,1017,13.3,4.5,8225,378,4.6,3.0,Calaveras,46.3,,1
+6011,Colusa,6,,"Colusa, Glenn, and Tehama counties combined combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,5792,729,12.6,4.8,6233,367,5.9,2.3,Colusa,62.8,,1
+6013,Contra Costa,1,5.1,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(2-8.2),Metro,252592,25341,10.0,0.9,270603,6848,2.5,0.4,Contra Costa,81.9,,0
+6015,Del Norte,7,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,5552,820,14.8,4.9,5900,352,6.0,2.9,Del Norte,72.0,,1
+6017,El Dorado,1,2.9,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-4.7),Metro,37099,3079,8.3,1.8,39584,1119,2.8,0.7,El Dorado,52.5,,0
+6019,Fresno,1,13.9,,,(8.7-19.2),Metro,277463,69007,24.9,1.2,297636,8296,2.8,0.3,Fresno,92.2,,0
+6021,Glenn,6,,"Colusa, Glenn, and Tehama counties combined combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,7605,1663,21.9,6.2,7995,365,4.6,2.2,Glenn,37.0,,1
+6023,Humboldt,5,,,Prevalence not available due to unreliable estimate,,Nonmetro,24882,4348,17.5,2.8,27655,578,2.1,0.8,Humboldt,42.4,,1
+6025,Imperial,3,10.1,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(2.6-17.5),Metro,50684,12456,24.6,3.0,54019,921,1.7,0.7,Imperial,68.5,,0
+6027,Inyo,6,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,3734,380,10.2,4.9,4046,309,7.6,4.2,Inyo,96.0,,1
+6029,Kern,2,6.6,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.9-11.2),Metro,258024,66061,25.6,1.5,275516,10923,4.0,0.4,Kern,47.7,,0
+6031,Kings,3,6.8,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.9-11.7),Metro,40602,8618,21.2,3.0,42931,1875,4.4,1.3,Kings,67.1,,0
+6033,Lake,4,,,Prevalence not available due to unreliable estimate,,Nonmetro,14235,2888,20.3,4.1,15680,844,5.4,2.4,Lake,73.5,,1
+6035,Lassen,7,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,5505,963,17.5,4.7,5928,348,5.9,2.8,Lassen,30.5,,1
+6037,Los Angeles,1,7.4,,,(5.9-8.9),Metro,1986834,350285,17.6,0.4,2142884,72105,3.4,0.1,Los Angeles,64.8,,0
+6039,Madera,1,14.4,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(3.8-25),Metro,43054,11666,27.1,3.5,46166,1294,2.8,0.9,Madera,98.6,,0
+6041,Marin,1,,,Prevalence not available due to unreliable estimate,,Metro,49554,4852,9.8,1.6,53417,1005,1.9,0.7,Marin,49.3,,0
+6043,Mariposa,8,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,2894,434,15.0,6.0,2955,34,1.2,1.2,Mariposa,60.6,,1
+6045,Mendocino,4,,,Prevalence not available due to unreliable estimate,,Nonmetro,18464,3102,16.8,4.3,19751,1107,5.6,1.5,Mendocino,61.7,,1
+6047,Merced,2,4.6,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(0.2-9),Metro,82432,21818,26.5,2.2,89059,3487,3.9,0.8,Merced,84.8,,0
+6049,Modoc,8,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,1630,388,23.8,17.2,1778,295,16.6,13.9,Modoc,94.5,,1
+6053,Monterey,2,,,Prevalence not available due to unreliable estimate,,Metro,110485,19568,17.7,1.7,118529,4693,4.0,0.6,Monterey,50.7,,0
+6055,Napa,3,,,Prevalence not available due to unreliable estimate,,Metro,25779,2595,10.1,2.3,28077,1129,4.0,1.1,Napa,52.5,,0
+6057,Nevada,4,,,Prevalence not available due to unreliable estimate,,Nonmetro,17138,1902,11.1,2.6,18260,627,3.4,1.5,Nevada,39.6,,1
+6059,Orange,1,8.4,,,(4.4-12.5),Metro,654890,69933,10.7,0.6,707227,22763,3.2,0.2,Orange,49.8,,0
+6061,Placer,1,4.1,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1-7.2),Metro,90287,5346,5.9,0.8,96527,2368,2.5,0.6,Placer,53.3,,0
+6063,Plumas,9,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,3317,501,15.1,8.0,3400,226,6.6,5.4,Plumas,45.6,,1
+6065,Riverside,1,4.6,,,(3-6.2),Metro,589363,77574,13.2,0.7,633703,24933,3.9,0.3,Riverside,58.3,,0
+6067,Sacramento,1,6.0,,,(2.7-9.3),Metro,359790,57409,16.0,0.8,384272,9562,2.5,0.3,Sacramento,65.7,,0
+6069,San Benito,1,6.8,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-12.4),Metro,16784,1372,8.2,2.7,18027,433,2.4,1.1,San Benito,66.9,,0
+6071,San Bernardino,1,8.3,,,(4.8-11.8),Metro,550334,96967,17.6,0.8,591291,25318,4.3,0.3,San Bernardino,60.8,,0
+6073,San Diego,1,7.4,,,(5-9.7),Metro,678012,79696,11.8,0.6,731104,27615,3.8,0.2,San Diego,50.3,,0
+6075,San Francisco,1,,,Prevalence not available due to unreliable estimate,,Metro,111040,10042,9.0,1.0,121673,2672,2.2,0.4,San Francisco,59.5,,0
+6077,San Joaquin,2,13.9,,,(7.3-20.6),Metro,205198,33650,16.4,1.2,219986,6130,2.8,0.4,San Joaquin,80.7,,0
+6079,San Luis Obispo,2,6.5,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-11.7),Metro,48397,6096,12.6,1.9,55621,2019,3.6,1.1,San Luis Obispo,35.8,,0
+6081,San Mateo,1,2.8,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(0.6-5.1),Metro,142723,8829,6.2,0.8,153804,3317,2.2,0.4,San Mateo,46.9,,0
+6083,Santa Barbara,2,,,Prevalence not available due to unreliable estimate,,Metro,97231,17297,17.8,1.9,110123,4680,4.2,0.8,Santa Barbara,30.3,,0
+6085,Santa Clara,1,4.4,,,(2.2-6.7),Metro,385311,26809,7.0,0.6,415274,7400,1.8,0.2,Santa Clara,37.9,,0
+6087,Santa Cruz,2,,,Prevalence not available due to unreliable estimate,,Metro,47492,5675,11.9,2.1,55173,1037,1.9,0.5,Santa Cruz,36.8,,0
+6089,Shasta,3,,,Prevalence not available due to unreliable estimate,,Metro,37990,5256,13.8,2.2,41188,2090,5.1,1.1,Shasta,36.9,,0
+6093,Siskiyou,7,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,8545,1749,20.5,5.0,9273,393,4.2,1.2,Siskiyou,41.3,,1
+6095,Solano,2,,,Prevalence not available due to unreliable estimate,,Metro,97484,12012,12.3,1.3,104026,3651,3.5,0.6,Solano,93.0,,0
+6097,Sonoma,2,,,Prevalence not available due to unreliable estimate,,Metro,91216,8733,9.6,1.4,98361,2339,2.4,0.6,Sonoma,54.2,,0
+6099,Stanislaus,2,5.2,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(0.3-10),Metro,145138,25260,17.4,1.5,155478,3555,2.3,0.4,Stanislaus,66.9,,0
+6101,Sutter,3,,,Prevalence not available due to unreliable estimate,,Metro,24640,4886,19.8,3.5,26143,823,3.1,1.3,Sutter,36.9,,0
+6103,Tehama,4,,"Colusa, Glenn, and Tehama counties combined combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,15404,3225,20.9,3.8,16440,713,4.3,1.6,Tehama,62.8,,1
+6105,Trinity,8,,"Del Norte, Lassen, Modoc, Plumas, Sierra, Siskiyou, and Trinity counties combined for analysis",Prevalence not available due to unreliable estimate,,Nonmetro,2721,593,21.8,8.8,2890,385,13.3,8.3,Trinity,56.4,,1
+6107,Tulare,2,,,Prevalence not available due to unreliable estimate,,Metro,140495,33954,24.2,1.7,149679,3738,2.5,0.5,Tulare,54.6,,0
+6109,Tuolumne,4,14.2,"Alpine, Amador, Calaveras, Inyo, Mariposa, Mono, and Tuolumne counties combined for analysis",Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.2-27.2),Nonmetro,9056,891,9.8,3.4,9886,380,3.8,1.8,Tuolumne,95.9,,1
+6111,Ventura,2,7.8,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(1.4-14.2),Metro,179852,22924,12.7,1.0,193595,6213,3.2,0.5,Ventura,41.9,,0
+6113,Yolo,1,,,Prevalence not available due to unreliable estimate,,Metro,43988,5334,12.1,2.4,51289,1378,2.7,0.7,Yolo,45.0,,0
+6115,Yuba,3,12.7,,Estimate is statistically unstable. Caution is recommended when reporting or relying on statistically unstable estimates.,(2.4-23.1),Metro,22749,4556,20.0,4.1,24335,1115,4.6,1.1,Yuba,63.1,,0

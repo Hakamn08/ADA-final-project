@@ -1,0 +1,21 @@
+# Select the cleaned California CSV when prompted.
+d <- read.csv("California_county_data.csv")
+print(R.version.string)
+stopifnot(nrow(d)==56, !anyDuplicated(d$FIPS))
+v <- c('rate','child_poverty_pct','children_under19_uninsured_pct','nonmetro')
+stopifnot(all(complete.cases(d[v])))
+print(table(d$metro)); print(summary(d[v]))
+for (g in list(d,d[d$nonmetro==0,],d[d$nonmetro==1,])) print(sapply(g[v[1:3]],function(z)c(mean=mean(z),SD=sd(z))))
+print(t.test(rate~metro,data=d)); print(cor(d[v[1:3]]))
+for (p in v[-1]) { a <- lm(reformulate(p,'rate'),data=d); print(cbind(coef(a),confint(a))) }
+m <- lm(rate~child_poverty_pct+children_under19_uninsured_pct+nonmetro,data=d)
+print(summary(m)); print(confint(m)); print(shapiro.test(resid(m)))
+# Base R Breusch-Pagan LM and VIF (no additional packages required)
+bp <- lm(I(resid(m)^2)~child_poverty_pct+children_under19_uninsured_pct+nonmetro,data=d)
+print(pchisq(nrow(d)*summary(bp)$r.squared,3,lower.tail=FALSE))
+for (p in v[-1]) print(c(p,1/(1-summary(lm(reformulate(setdiff(v[-1],p),p),data=d))$r.squared)))
+print(head(sort(setNames(cooks.distance(m),d$county),decreasing=TRUE)))
+print(summary(update(m, data=subset(d,county!='Alpine')))); print(confint(update(m,data=subset(d,county!='Alpine'))))
+par(mfrow=c(2,2)); plot(m); par(mfrow=c(1,1))
+boxplot(rate~metro,data=d,ylab='Pediatric asthma ED visit rate')
+for(p in v[2:3]) {plot(d[[p]],d$rate,xlab=p,ylab='ED visit rate'); abline(lm(reformulate(p,'rate'),data=d))}
